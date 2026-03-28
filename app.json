@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "GoHomeyy",
+    "slug": "gohommey",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#1A1A1A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gohommey.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1A1A1A"
+      },
+      "package": "com.gohommey.app"
+    },
+    "scheme": "gohommey",
+    "plugins": ["expo-router"]
+  }
+}
